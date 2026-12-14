@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Practical HR advisory, employee relations support, workplace investigations, HR templates and supervisor training for Australian businesses.">
+<title>360 HR Solutions | Practical HR Support for Australian Businesses</title>
+<style>
+:root{--bg:#090909;--panel:#141414;--gold:#c9a45c;--gold2:#e4c783;--text:#f6f3ed;--muted:#b8b2a7;--line:#302a20;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1140px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(9,9,9,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-size:19px;font-weight:800;letter-spacing:.08em}.brand span{color:var(--gold)}
+nav{display:flex;gap:25px;align-items:center;font-size:13px;color:var(--muted)}nav a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border:1px solid var(--gold);border-radius:3px;color:#0b0b0b;background:var(--gold);font-weight:700;font-size:13px;letter-spacing:.02em;transition:.2s}
+.btn:hover{background:var(--gold2);border-color:var(--gold2)}.btn.outline{background:transparent;color:var(--gold)}
+.hero{padding:100px 0 92px;background:radial-gradient(ellipse at 78% 15%,rgba(201,164,92,.13),transparent 36%),linear-gradient(130deg,#0a0a0a,#111 70%,#0b0b0b);border-bottom:1px solid var(--line)}
+.eyebrow{color:var(--gold);font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:800}
+h1{font-size:clamp(40px,6vw,70px);line-height:1.06;letter-spacing:-.045em;max-width:800px;margin:20px 0}
+h1 em{font-style:normal;color:var(--gold)}.lead{max-width:660px;color:var(--muted);font-size:18px;margin:0 0 30px}
+.actions{display:flex;gap:13px;flex-wrap:wrap}.hero-note{margin-top:42px;color:#898276;font-size:12px;letter-spacing:.04em}
+section{padding:82px 0}.section-head{max-width:680px;margin-bottom:38px}.section-head h2{font-size:clamp(29px,4vw,43px);line-height:1.15;margin:12px 0}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--panel);border:1px solid var(--line);padding:27px;border-radius:4px;min-height:210px}.num{color:var(--gold);font-size:12px;letter-spacing:.12em;font-weight:800}.card h3{font-size:19px;margin:12px 0 8px}.card p{font-size:14px;color:var(--muted);margin:0}
+.band{background:#111;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.split h2{font-size:clamp(29px,4vw,42px);line-height:1.16;margin:13px 0}.split p{color:var(--muted)}
+.checks{list-style:none;padding:0;margin:25px 0}.checks li{padding:9px 0;border-bottom:1px solid var(--line);color:#ddd5c8;font-size:14px}.checks li:before{content:"✓";color:var(--gold);font-weight:900;margin-right:12px}
+.product{background:linear-gradient(145deg,#17140e,#111);border:1px solid #4a3b22;padding:30px;border-radius:4px}.product h3{font-size:23px;margin:10px 0}.product p{font-size:14px;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{border-top:2px solid var(--gold);padding-top:18px}.step b{display:block;font-size:17px;margin-bottom:7px}.step p{color:var(--muted);font-size:14px;margin:0}
+.cta{padding:65px 0;background:linear-gradient(110deg,#17130c,#0d0d0d);border-top:1px solid var(--line)}.cta-inner{display:flex;justify-content:space-between;align-items:center;gap:25px}.cta h2{font-size:clamp(28px,4vw,40px);margin:0 0 8px}.cta p{margin:0;color:var(--muted)}
+form{display:grid;gap:12px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}input,select,textarea{width:100%;background:#0c0c0c;border:1px solid #40392e;color:var(--text);padding:13px 14px;border-radius:3px;font:inherit;font-size:14px}textarea{min-height:120px;resize:vertical}input:focus,select:focus,textarea:focus{outline:1px solid var(--gold)}.form-note{font-size:12px;color:#938b7e}
+footer{padding:30px 0;border-top:1px solid var(--line);color:#8f887d;font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:800px){nav{display:none}.grid{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr;gap:30px}.steps{grid-template-columns:1fr}.cta-inner{display:block}.cta .btn{margin-top:22px}}
+@media(max-width:540px){.grid,.form-grid{grid-template-columns:1fr}.hero{padding:76px 0 65px}section{padding:62px 0}.brand{font-size:16px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">360 <span>HR SOLUTIONS</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#services">Services</a><a href="#products">HR Resources</a><a href="#approach">Our Approach</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="#contact">Enquire now</a>
+  </div>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Practical people solutions · Australia</div>
+      <h1>People challenges deserve <em>practical HR solutions.</em></h1>
+      <p class="lead">Straightforward HR advisory, employee relations support and practical workplace resources for businesses that want to lead their people with confidence.</p>
+      <div class="actions"><a class="btn" href="#contact">Discuss your HR needs</a><a class="btn outline" href="#services">Explore our services</a></div>
+      <div class="hero-note">PEOPLE · PERFORMANCE · WORKPLACE RELATIONS</div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">What we do</div><h2>HR support that helps your business move forward.</h2><p>Flexible support for growing businesses, operational teams and leaders who need clear, considered people advice.</p></div>
+      <div class="grid">
+        <article class="card"><div class="num">01 / ADVISORY</div><h3>HR Advisory</h3><p>Practical guidance on everyday people matters, workplace processes, policies and employment documentation.</p></article>
+        <article class="card"><div class="num">02 / EMPLOYEE RELATIONS</div><h3>Employee Relations</h3><p>Support with performance concerns, grievances, conduct matters, disciplinary processes and workplace communication.</p></article>
+        <article class="card"><div class="num">03 / INVESTIGATIONS</div><h3>Workplace Investigations</h3><p>Structured investigation planning, interview preparation, evidence organisation and clear outcome reporting.</p></article>
+        <article class="card"><div class="num">04 / PEOPLE SYSTEMS</div><h3>HR Policies &amp; Processes</h3><p>Develop and review practical policies, procedures, onboarding processes and people-management tools.</p></article>
+        <article class="card"><div class="num">05 / PERFORMANCE</div><h3>Performance Management</h3><p>Probation reviews, performance improvement plans, coaching frameworks and manager guidance.</p></article>
+        <article class="card"><div class="num">06 / CAPABILITY</div><h3>Supervisor Training</h3><p>Practical learning sessions to help supervisors manage conversations, expectations and workplace issues.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="approach">
+    <div class="wrap split">
+      <div>
+        <div class="eyebrow">A clear, people-focused approach</div>
+        <h2>Confident decisions start with a sound process.</h2>
+        <p>Good HR support should be accessible, commercially aware and grounded in fair, consistent processes. We help turn complex people issues into clear next steps.</p>
+        <ul class="checks">
+          <li>Practical advice in plain English</li>
+          <li>Structured and fair workplace processes</li>
+          <li>Documentation built for real operational use</li>
+          <li>Flexible support to suit your business</li>
+        </ul>
+      </div>
+      <div class="product">
+        <div class="eyebrow">Built for busy leaders</div>
+        <h3>Useful tools. Clear guidance. Better conversations.</h3>
+        <p>From a probation review to a complex employee relations matter, the right framework helps managers take consistent and well-documented action.</p>
+        <a class="btn outline" href="#contact">Ask about HR support</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">HR resources</div><h2>Practical resources for everyday people management.</h2><p>A planned digital resource library for managers, supervisors and small business owners.</p></div>
+      <div class="grid">
+        <article class="card"><div class="num">RESOURCE 01</div><h3>Probation Review Toolkit</h3><p>Structured review questions, rating guidance and action planning.</p></article>
+        <article class="card"><div class="num">RESOURCE 02</div><h3>Performance Improvement Plan</h3><p>Clear objectives, support actions, review points and progress records.</p></article>
+        <article class="card"><div class="num">RESOURCE 03</div><h3>Investigation Toolkit</h3><p>Planning checklists, interview guides and evidence-register frameworks.</p></article>
+      </div>
+      <p class="form-note" style="margin-top:18px">Digital products are planned for launch. No products are currently available for purchase.</p>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">How it works</div><h2>Support that starts with understanding your needs.</h2></div>
+      <div class="steps">
+        <div class="step"><b>01. Tell us what you need</b><p>Share a brief outline of your business and the people matter you are working through.</p></div>
+        <div class="step"><b>02. Agree on the support</b><p>We clarify the scope, timing, deliverables and fees before any work begins.</p></div>
+        <div class="step"><b>03. Move forward with clarity</b><p>Receive practical guidance and agreed documentation or support.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap split">
+      <div>
+        <div class="eyebrow">Start a conversation</div>
+        <h2>Let's talk about your HR needs.</h2>
+        <p>Tell us a little about your business and what support you are looking for. We will use your enquiry to understand the scope and discuss possible next steps.</p>
+        <p class="form-note">This is a demonstration contact form. It does not send or store enquiries until connected to a secure form service.</p>
+      </div>
+      <form onsubmit="event.preventDefault();document.getElementById('form-status').textContent='Thanks. This demo form is not connected yet. Please use the contact details supplied by the business once published.';">
+        <div class="form-grid"><input aria-label="Your name" placeholder="Your name" required><input type="email" aria-label="Email address" placeholder="Email address" required></div>
+        <input aria-label="Business name" placeholder="Business name (optional)">
+        <select aria-label="Type of support"><option value="">What support are you looking for?</option><option>HR advisory</option><option>Employee relations</option><option>Workplace investigation</option><option>Policies and documentation</option><option>Training</option><option>Other</option></select>
+        <textarea aria-label="Message" placeholder="Briefly tell us how we can help"></textarea>
+        <button class="btn" type="submit">Prepare enquiry</button>
+        <div id="form-status" class="form-note" role="status"></div>
+      </form>
+    </div>
+  </section>
+  <section class="cta"><div class="wrap cta-inner"><div><h2>Good people practices build stronger businesses.</h2><p>Practical HR support for the moments that matter.</p></div><a class="btn" href="#contact">Make an enquiry</a></div></section>
+</main>
+<footer><div class="wrap footer-inner"><div>© <span id="year"></span> 360 HR Solutions. All rights reserved.</div><div>Perth, Western Australia · Serving Australian businesses</div></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
